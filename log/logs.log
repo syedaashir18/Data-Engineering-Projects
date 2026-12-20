@@ -1,0 +1,7 @@
+2026-12-20 22:46:51.588759: Step1: Extraction Completed (raw data saved to staging)
+2026-12-20 22:46:51.632356: Step2: Transformation Completed
+2026-12-20 22:46:57.223207: Database BanksDB is ready
+2026-12-20 22:46:57.622327: Step3: Loading Completed (SQL Server + CSV)
+2026-12-20 22:46:57.634995: Step4: Query Completed -> SELECT * FROM banks
+2026-12-20 22:46:57.672857: Step4: Query Completed -> SELECT AVG(market_cap_gbp) AS avg_gbp FROM banks
+2026-12-20 22:46:57.697452: Step4: Query Completed -> SELECT TOP 5 bank_name FROM banks
